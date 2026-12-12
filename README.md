@@ -1,5 +1,7 @@
 # Meizu M5c (m5c)
 
+> Historical copy. The maintained branch is [ReMeizu/android_device_meizu_m5c · lineage-16.0](https://github.com/ReMeizu/android_device_meizu_m5c/tree/lineage-16.0).
+
 Device tree for the Meizu M5c for LineageOS 16.0 (Android 9).
 
 ## Specifications
@@ -35,4 +37,4 @@ breakfast m5c
 brunch m5c
 ```
 
-Project overview: https://github.com/nomorecoolnicknames/remeizu
+Project overview: https://github.com/ReMeizu
